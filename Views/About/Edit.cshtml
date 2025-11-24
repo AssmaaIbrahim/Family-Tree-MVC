@@ -1,0 +1,32 @@
+﻿@model Famıly_Tree.Models.AboutContent
+
+@* <link rel="stylesheet" href="/css/editAbout.css" /> *@
+
+<div class="about-page">
+    <div class="about-content">
+        <h1 class="text-center mb-4">✏️ تعديل محتوى من نحن</h1>
+
+        <form asp-action="Edit" method="post" class="p-4 rounded shadow bg-white mb-5" style="max-width: 600px; margin: auto;" dir="rtl">
+            <div class="m-3">
+                <label>العنوان</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="m-3">
+                <label>الوصف</label>
+                <textarea asp-for="Description" class="form-control" rows="8"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <a asp-action="Index" class="cancel-btn btn btn-danger">إلغاء</a>
+            <button type="submit" class="btn btn-primary m-3"> حفظ</button>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,72 @@
+﻿body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    color: white;
+    background: linear-gradient(135deg, #005430, #000000);
+}
+
+.donation-page {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+    .donation-page .content {
+        max-width: 600px;
+    }
+
+    .donation-page h1 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .donation-page p {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+.donation-box {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+    .donation-box h5 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .donation-box p {
+        font-size: 16px;
+        margin: 5px 0;
+    }
+
+.donation-img {
+    max-width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+}
+
+.thanks {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.btn-light {
+    color: #27ae60;
+    background-color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+    .btn-light:hover {
+        background-color: #f1f1f1;
+    }

@@ -1,0 +1,66 @@
+﻿@model List<Famıly_Tree.ViewModel.PendingRequestViewModel>
+
+@{
+    ViewData["Title"] = "قائمة الطلبات في انتظار الموافقة";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">📑 قائمة الطلبات في انتظار الموافقة</h2>
+
+    @if (Model.Count == 0)
+    {
+        <div class="alert alert-info text-center">
+            لا توجد طلبات في انتظار الموافقة حاليًا.
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>الاسم</th>
+                    <th>الصورة</th>
+                    <th>سنة الميلاد</th>
+                    <th>سنة الوفاة</th>
+                    <th>متوفي؟</th>
+                    <th>تاريخ الطلب</th>
+                    <th>مقدم الطلب</th>
+                    <th>الرقم القومي</th>
+                    <th>الهاتف</th>
+                    <th>النوع</th>
+                    <th>إجراءات</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var request in Model)
+                {
+                    <tr>
+                        <td>@request.Name</td>
+                        <td><img src="@request.ImageUrl" alt="Alternate Text"  width="50"height="50"/></td>
+                        <td>@request.BirthYear</td>
+                        <td>@request.DeathYear</td>
+                        <td>@(request.IsDead ? "نعم" : "لا")</td>
+                        <td>@request.RequestDate.ToString("yyyy/MM/dd")</td>
+                        <td>@request.UserFullName</td>
+                        <td>@request.NationalIdCard</td>
+                        <td>@request.Phone</td>
+                        <td>@request.Gender</td>
+                        <td>
+                            <div class="d-flex gap-2">
+                                <form asp-action="ApproveRequest" asp-route-id="@request.Id" method="post">
+                                    <button type="submit" class="btn btn-success btn-sm">✔️ موافقة</button>
+                                </form>
+
+                                <form asp-action="RejectRequest" asp-route-id="@request.Id" method="post">
+                                    <button type="submit" class="btn btn-danger btn-sm">❌ رفض</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

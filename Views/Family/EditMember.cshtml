@@ -1,0 +1,72 @@
+﻿@model Famıly_Tree.ViewModel.UpdateMemberViewModel
+@{
+
+    ViewData["Title"] = "إضافة فرد جديد";
+    var parents = ViewBag.Parents as List<Famıly_Tree.Models.FamilyMember>;
+}
+
+<h2 class="text-center my-4 text-success">إضافة فرد جديد</h2>
+
+<form asp-action="UpdateNode" asp-controller="Family" method="post" enctype="multipart/form-data" class="p-4 rounded shadow bg-white mb-5" style="max-width: 600px; margin: auto;">
+    <div class="mb-3">
+        <input asp-for="Id"  class="form-control"  hidden />
+    </div>
+    
+    <div class="mb-3">
+        <input asp-for="Name" placeholder="الاسم" class="form-control" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="BirthYear" placeholder="سنة الميلاد" type="number" class="form-control" />
+        <span asp-validation-for="BirthYear" class="text-danger"></span>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsDead" class="form-check-input" type="checkbox" id="IsDeadCheck" />
+        <label class="form-check-label" for="IsDeadCheck">متوفي</label>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="DeathYear" placeholder="سنة الوفاة" type="number" class="form-control" />
+        <span asp-validation-for="DeathYear" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="NationalIdCard" placeholder="الرقم القومي" class="form-control" />
+        <span asp-validation-for="NationalIdCard" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="Phone" placeholder="رقم الهاتف" class="form-control" />
+        <span asp-validation-for="Phone" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <select asp-for="Gender" class="form-select" required>
+            <option value="">النوع</option>
+            <option value="ذكر">ذكر</option>
+            <option value="أنثى">أنثى</option>
+        </select>
+        <span asp-validation-for="Gender" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <input asp-for="ParentId" class="form-control"  hidden />
+
+    </div>
+
+    <div class="mb-3">
+        <input type="file" name="ImageFile" accept="image/*" class="form-control" />
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn btn-success">تعديل</button>
+        <a asp-action="Index" class="btn btn-secondary">إلغاء</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+

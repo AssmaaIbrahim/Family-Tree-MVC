@@ -1,0 +1,17 @@
+﻿@model Famıly_Tree.Models.AboutContent
+
+<link rel="stylesheet" href="/css/about.css" />
+
+<div class="about-page">
+    <div class="about-content">
+        
+        <h1>@(Model?.Title ?? "عن العائلة")</h1>
+        <p>@(Model?.Description ?? "لم يتم إعداد بيانات من نحن بعد.")</p>
+
+        @if (User.IsInRole("Admin"))
+        {
+            <a asp-action="Edit" class="btn btn-success">تعديل المحتوى</a>
+        }
+
+    </div>
+</div>

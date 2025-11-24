@@ -1,0 +1,42 @@
+﻿@model Family_Tree.ViewModel.LoginViewModel
+
+@{
+    ViewData["Title"] = "تسجيل الدخول";
+}
+
+<link rel="stylesheet" href="/css/register.css" />
+
+<div class="card" dir="rtl">
+    <h2 class="text-center">تسجيل الدخول</h2>
+
+    <form asp-action="Login" method="post">
+        @Html.AntiForgeryToken()
+        <input asp-for="Email" placeholder="البريد الإلكتروني" />
+        <span asp-validation-for="Email" class="validation-message"></span>
+
+        <input asp-for="Password" type="password" placeholder="كلمة المرور" />
+        <span asp-validation-for="Password" class="validation-message"></span>
+
+        <input type="hidden" name="returnUrl" value="@ViewData["ReturnUrl"]" />
+
+        <button type="submit">دخول</button>
+    </form>
+
+    <p class="mt-3">ليس لديك حساب؟ <a href="/Account/Register">سجل من هنا</a></p>
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="error-summary">
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <p class="error">@error.ErrorMessage</p>
+            }
+        </div>
+    }
+</div>
+
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

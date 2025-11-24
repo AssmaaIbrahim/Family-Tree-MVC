@@ -1,0 +1,52 @@
+﻿
+@{
+    ViewData["Title"] = "ManageDonationPermission";
+}
+
+<h1>ManageDonationPermission</h1>
+
+@model List<Famıly_Tree.Models.ApplicationUser>
+
+@{
+    ViewData["Title"] = "إدارة صلاحيات التبرع";
+}
+
+<h2>إدارة صلاحيات الوصول لصفحة التبرع</h2>
+
+<table class="table table-bordered table-striped mt-4">
+    <thead>
+        <tr>
+            <th>الاسم</th>
+            <th>البريد الإلكتروني</th>
+            <th>الصلاحية الحالية</th>
+            <th>الإجراء</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.UserName</td>
+                <td>@user.Email</td>
+                <td>
+                    @if (user.CanAccessDonationPage)
+                    {
+                        <span class="text-success">✅ لديه صلاحية</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">❌ لا يملك صلاحية</span>
+                    }
+                </td>
+                <td>
+                    <form asp-action="ToggleDonationAccess" asp-controller="Donation" method="post">
+                        <input type="hidden" name="userId" value="@user.Id" />
+                        <button type="submit" class="btn btn-sm @(user.CanAccessDonationPage ? "btn-danger" : "btn-success")">
+                            @(user.CanAccessDonationPage ? "إلغاء الصلاحية" : "منح الصلاحية")
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,82 @@
+﻿
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #005430, #000000);
+    min-height: 100vh;
+    background-position: center;
+    color: white;
+}
+
+
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 100px auto;
+}
+
+    .card h2 {
+        margin-bottom: 20px;
+    }
+
+    .card input, .card select {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+    }
+
+        .card input::placeholder {
+            color: #ccc;
+        }
+
+    .card select {
+        color: white;
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .card button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 25px;
+        background: #13b813;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .card p {
+        margin-top: 20px;
+        font-size: 13px;
+    }
+
+        .card p a {
+            color: #aaffaa;
+            text-decoration: none;
+        }
+
+
+.validation-message {
+    color: #ffd1d1;
+    font-size: 12px;
+    text-align: left;
+    display: block;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+.error-summary p {
+    color: #ffd1d1;
+    font-size: 13px;
+    margin: 5px 0;
+}

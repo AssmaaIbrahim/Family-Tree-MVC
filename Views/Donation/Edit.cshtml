@@ -1,0 +1,47 @@
+﻿@model Famıly_Tree.Models.DonationContent
+@{
+    ViewData["Title"] = "تعديل التبرعات";
+}
+}
+
+
+
+        <h2 class="text-center mb-4">تعديل صفحة التبرعات</h2>
+
+        <form asp-action="Edit" method="post" class="p-4 rounded shadow bg-white mb-5" style="max-width: 600px; margin: auto;" dir="rtl">
+
+            <div class="mb-3">
+                <label class="form-label">العنوان:</label>
+                <input type="text" asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">الوصف:</label>
+                <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">STC PAY:</label>
+                <input type="text" asp-for="VodafoneNumber" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">IBAN:</label>
+                <input type="text" asp-for="BankAccount" class="form-control" />
+            </div>
+
+            <button type="submit" class="btn btn-success m-3">حفظ</button>
+            <a href="/" class="btn btn-danger ">إلغاء</a>
+
+            @if (ViewBag.Message != null)
+            {
+                <div class="alert alert-success mt-3">@ViewBag.Message</div>
+            }
+
+        </form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

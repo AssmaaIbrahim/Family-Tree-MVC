@@ -1,0 +1,77 @@
+﻿@model Famıly_Tree.ViewModel.CreateMemberViewModel;
+@{
+    var parents = ViewBag.Parents as List<Famıly_Tree.Models.FamilyMember>;
+}
+<form asp-action="AddPerson" asp-controller="Family" method="post" enctype="multipart/form-data">
+    <div class="modal fade" id="addPersonModal" tabindex="-1" aria-labelledby="addPersonModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="addPersonModalLabel">إضافة فرد جديد</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <input name="Name" placeholder="الاسم" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <input name="BirthYear" placeholder="سنة الميلاد" type="number" class="form-control" />
+                    </div>
+
+
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" name="IsDead" id="IsDeadCheck" />
+                        <label class="form-check-label" for="IsDeadCheck">متوفي</label>
+                    </div>
+
+                    <div class="mb-3">
+                        <input name="DeathYear" placeholder="سنة الوفاة" type="number" class="form-control" />
+                    </div>
+
+                    <div class="mb-3">
+                        <input name="nationalIdCard" placeholder="الرقم القومي" class="form-control" />
+                    </div>
+
+                    <div class="mb-3">
+                        <input name="phone" placeholder="رقم الهاتف" class="form-control" />
+                    </div>
+
+                    <div class="mb-3">
+                        <select name="gender" class="form-select" required>
+                            <option value="">النوع</option>
+                            <option value="ذكر">ذكر</option>
+                            <option value="أنثى">أنثى</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <select name="ParentId" class="form-select">
+                            <option value="">بدون أب</option>
+                            @foreach (var member in parents)
+                            {
+                                <option value="@member.Id">@member.Name</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="file" name="ImageFile" accept="image/*" class="form-control" />
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-success">إضافة</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</form>
+
+
+<script src="/js/OrgChart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

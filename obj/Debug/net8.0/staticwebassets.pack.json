@@ -1,0 +1,349 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Famıly Tree.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Famıly Tree.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\Login.css",
+      "PackagePath": "staticwebassets\\css\\Login.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\about.css",
+      "PackagePath": "staticwebassets\\css\\about.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\donation.css",
+      "PackagePath": "staticwebassets\\css\\donation.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\family-tree.css",
+      "PackagePath": "staticwebassets\\css\\family-tree.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\register.css",
+      "PackagePath": "staticwebassets\\css\\register.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\094b49f1-cb23-43ce-be96-62a71cee38fe.jpeg",
+      "PackagePath": "staticwebassets\\images\\094b49f1-cb23-43ce-be96-62a71cee38fe.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\0d524dce-7a1a-49e1-b8b8-904e772c65ec.jpeg",
+      "PackagePath": "staticwebassets\\images\\0d524dce-7a1a-49e1-b8b8-904e772c65ec.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\612e4b99-4fd1-4456-8990-ba543f7a9a19.jpeg",
+      "PackagePath": "staticwebassets\\images\\612e4b99-4fd1-4456-8990-ba543f7a9a19.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\93513423-c089-4658-bb59-97485e97b089.jpeg",
+      "PackagePath": "staticwebassets\\images\\93513423-c089-4658-bb59-97485e97b089.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\a673a1d5-c1bd-45ab-8eaa-fa902bbb8970.png",
+      "PackagePath": "staticwebassets\\images\\a673a1d5-c1bd-45ab-8eaa-fa902bbb8970.png"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\ac4aa841-3248-4a32-bb92-0ac7a011a0ff.png",
+      "PackagePath": "staticwebassets\\images\\ac4aa841-3248-4a32-bb92-0ac7a011a0ff.png"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\aee1e7a3-5a81-4321-aec1-c74735e7e45d.jpeg",
+      "PackagePath": "staticwebassets\\images\\aee1e7a3-5a81-4321-aec1-c74735e7e45d.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\b924b6e8-7deb-45dd-bb91-b527c6cc9482.png",
+      "PackagePath": "staticwebassets\\images\\b924b6e8-7deb-45dd-bb91-b527c6cc9482.png"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\d1cc3377-69af-453f-ba12-f29da3d6abf5.png",
+      "PackagePath": "staticwebassets\\images\\d1cc3377-69af-453f-ba12-f29da3d6abf5.png"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\da832614-a757-4bb5-a8d3-2aa5bdeaf627.jpeg",
+      "PackagePath": "staticwebassets\\images\\da832614-a757-4bb5-a8d3-2aa5bdeaf627.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\default.png",
+      "PackagePath": "staticwebassets\\images\\default.png"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\f36bad1b-b8cb-42d2-ba7d-8336888d6e3d.jpeg",
+      "PackagePath": "staticwebassets\\images\\f36bad1b-b8cb-42d2-ba7d-8336888d6e3d.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\images\\pexels-minan1398-1131458.jpg",
+      "PackagePath": "staticwebassets\\images\\pexels-minan1398-1131458.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\js\\family-tree.js",
+      "PackagePath": "staticwebassets\\js\\family-tree.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\js\\orgchart.d.ts",
+      "PackagePath": "staticwebassets\\js\\orgchart.d.ts"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\js\\orgchart.js",
+      "PackagePath": "staticwebassets\\js\\orgchart.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ahmed\\Downloads\\Final En sha2 allah\\Famıly Tree (fin)\\Famıly Tree\\Famıly Tree\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Famıly Tree.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Famıly Tree.props",
+      "PackagePath": "build\\Famıly Tree.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Famıly Tree.props",
+      "PackagePath": "buildMultiTargeting\\Famıly Tree.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Famıly Tree.props",
+      "PackagePath": "buildTransitive\\Famıly Tree.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

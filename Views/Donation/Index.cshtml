@@ -1,0 +1,31 @@
+﻿@model Famıly_Tree.Models.DonationContent
+
+@{
+    ViewData["Title"] = "صفحة التبرعات";
+}
+
+<link rel="stylesheet" href="/css/donation.css" />
+
+<div class="donation-page text-center">
+    <div class="content">
+        <h1>شجرة العائلة ❤️</h1>
+        <p> خليك جزء من القصة</p>
+
+        <div class="donation-box">
+            <h5>@Model.Title</h5>
+            <p>@Model.Description</p>
+            <p>STC PAY: <strong>@Model.VodafoneNumber</strong></p>
+            <p>IBAN :<strong>@Model.BankAccount</strong></p>
+        </div>
+
+        @if (User.IsInRole("Admin"))
+        {
+            <div class="admin-actions mt-4">
+                <a asp-controller="Donation" asp-action="Edit" class="btn btn-outline-primary me-2">✏️ تعديل المحتوى</a>
+                <a asp-controller="Donation" asp-action="ManageDonationPermission" class="btn btn-outline-warning">⚙️ إدارة صلاحيات التبرع</a>
+            </div>
+        }
+
+        <a href="/" class="btn btn-light mt-3">🏠 رجوع للرئيسية</a>
+    </div>
+</div>
